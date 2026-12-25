@@ -55,7 +55,7 @@ photo of if something still does not open.
   Package Installer (its Settings menu, installs from USB or `/data/pkg`) as a fallback.
 
 ## Credits
-codded and developed by The DM & 
+codded and developed by The DM & Ahmed74755
 ## Social Media
 
 - **YouTube:** [The DM](https://www.youtube.com/@The-dm2010/videos)
