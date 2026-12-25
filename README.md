@@ -56,7 +56,6 @@ photo of if something still does not open.
 
 ## Credits
 codded and developed by The DM & 
-the offical accounts of developer:
 ## Social Media
 
 - **YouTube:** [The DM](https://www.youtube.com/@The-dm2010/videos)
