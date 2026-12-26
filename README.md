@@ -61,3 +61,4 @@ codded and developed by The DM & Ahmed74755
 - **YouTube:** [The DM](https://www.youtube.com/@The-dm2010/videos)
 - **Instagram:** [@thedm1226](https://www.instagram.com/thedm1226/)
 - **X (Twitter):** [@thdm2612](https://x.com/thdm2612)
+- **Instagram:** [@8dos2](https://www.instagram.com/8dos2/)
